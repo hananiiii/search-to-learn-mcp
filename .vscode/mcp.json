@@ -1,0 +1,5 @@
+{ "servers": 
+{ "learn-mcp": 
+{ "type": "stdio",
+ "command": "python",
+  "args": ["server.py"] } } }
